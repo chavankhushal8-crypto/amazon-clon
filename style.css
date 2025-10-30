@@ -1,0 +1,210 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+.header {
+  background-color: #131921;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.logo span {
+  color: #f3a847;
+}
+
+.search-box {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 3px 0 0 3px;
+}
+
+.search-btn {
+  background-color: #febd69;
+  border: none;
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 0 3px 3px 0;
+}
+
+.cart {
+  margin-left: 15px;
+}
+
+
+.nav {
+  background-color: #232f3e;
+  color: white;
+  padding: 8px 20px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+  font-size: 14px;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+
+.banner {
+  background: url('https://via.placeholder.com/1500x400?text=Smartphones+Offer') no-repeat center/cover;
+  color: black;
+  text-align: center;
+  font-size: 20px;
+  background-color: #e3e6e6;
+}
+
+
+.product-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 10px;
+  background-color: #e3e6e6;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background-color: white;
+  border-radius: 8px;
+  width: 300px;
+  padding: 15px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.product-card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.grid div {
+  text-align: center;
+}
+
+.grid img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.grid p {
+  font-size: 13px;
+  color: #111;
+  margin-top: 4px;
+}
+
+.product-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #007185;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.product-card a:hover {
+  text-decoration: underline;
+}
+
+
+.footer {
+  background-color: #131921;
+  color: #ccc;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.back-to-top {
+  background-color: #37475a;
+  text-align: center;
+  padding: 15px 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.back-to-top:hover {
+  background-color: #485769;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+  border-bottom: 1px solid #3a4553;
+  flex-wrap: wrap;
+}
+
+.footer-column {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.footer-column h3 {
+  color: #fff;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-column a {
+  display: block;
+  color: #ddd;
+  text-decoration: none;
+  margin: 6px 0;
+}
+
+.footer-column a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #131a22;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  width: 90px;
+  margin-right: 20px;
+}
+
+.footer-country {
+  display: flex;
+  gap: 10px;
+}
+
+.lang-btn, .country-btn {
+  background-color: transparent;
+  border: 1px solid #848688;
+  color: #ddd;
+  padding: 6px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.lang-btn:hover, .country-btn:hover {
+  border-color: #fff;
+}
